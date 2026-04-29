@@ -15,9 +15,9 @@ app.get('/api/movies', getMovies);
 
 app.post('/api/movies', addMovies);
 
-app.patch('/api/movies', updateMovies);
+app.patch('/api/movies/:id', updateMovies);
 
-app.delete('/api/movies', deleteMovies);
+app.delete('/api/movies/:id', deleteMovies);
 
 app.listen(PORT, () => {
     console.log('Running on port', PORT);
